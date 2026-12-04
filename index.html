@@ -39,7 +39,7 @@
   <div class="nav-inner">
     <div class="nav-logo">Debanjan Mondal<span>.</span></div>
     <div class="nav-right">
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#approach">Approach</a></li>
         <li><a href="#arc">Arc</a></li>
         <li><a href="#platforms">Professional</a></li>
@@ -51,6 +51,9 @@
       <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
@@ -470,6 +473,32 @@
         <div class="work-item">
           <div class="work-meta">
             <span class="num">01</span>
+            <span class="mono domain">Document AI · Agentic</span>
+            <span class="ctx">Solo build<br />2026</span>
+          </div>
+          <div class="work-body">
+            <h3>Agentic IDP</h3>
+            <p>
+              Intelligent document processing that runs entirely on local models. Give it a PDF or
+              an image: it classifies the document, then extracts entities against a JSON Schema,
+              used as the decoding constraint so the output is schema-valid by construction. A
+              second verify pass re-reads the page and can overrule the first extraction, and field
+              confidence is capped by evidence outside the model's own self-score. Served by a
+              FastAPI worker with a Streamlit review queue.
+            </p>
+            <div class="stack">
+              <span>Ollama</span><span>JSON Schema decoding</span><span>Verify pass</span><span>PaddleOCR</span><span>FastAPI</span><span>Streamlit</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/debanjanm/Agentic-IDP" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://github.com/debanjanm/Agentic-IDP/blob/main/docs/architecture.md" target="_blank" rel="noopener">Architecture ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="num">02</span>
             <span class="mono domain">Agentic RAG · Memory</span>
             <span class="ctx">Solo build<br />2026</span>
           </div>
@@ -494,7 +523,7 @@
 
         <div class="work-item">
           <div class="work-meta">
-            <span class="num">02</span>
+            <span class="num">03</span>
             <span class="mono domain">Statistics · Agentic</span>
             <span class="ctx">Solo build<br />2026</span>
           </div>
@@ -518,7 +547,7 @@
 
         <div class="work-item">
           <div class="work-meta">
-            <span class="num">03</span>
+            <span class="num">04</span>
             <span class="mono domain">Agent Memory</span>
             <span class="ctx">Solo build<br />2026</span>
           </div>

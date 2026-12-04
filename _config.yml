@@ -19,5 +19,4 @@ feed:
 # Working docs live in the repo but are not part of the site.
 exclude:
   - PLAN.md
-  - PORTFOLIO.md
   - README.md

@@ -34,8 +34,8 @@ no internal system names, no internal scale figures, no code.
 ## Polish
 
 - [ ] Favicon and `og:image` (LinkedIn previews currently render as bare text)
-- [ ] Mobile navigation on the homepage (links hide below 960px with no menu)
-- [ ] Add Agentic-IDP to Personal Work once its public README is pushed
+- [x] Mobile navigation on the homepage (menu button below 960px)
+- [x] Add Agentic-IDP to Personal Work
 - [ ] Privacy-friendly analytics (GoatCounter or Plausible)
 - [ ] Accessibility pass: contrast in both themes, focus states
 

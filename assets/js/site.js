@@ -23,3 +23,13 @@ document.getElementById('theme-toggle').addEventListener('click', () => {
   else document.documentElement.setAttribute('data-theme', 'light');
   try { localStorage.setItem('theme', isLight ? 'dark' : 'light'); } catch (e) {}
 });
+
+// Mobile nav
+(function () {
+  const btn = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (!btn || !links) return;
+  const set = (open) => { links.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); };
+  btn.addEventListener('click', () => set(!links.classList.contains('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => set(false)));
+})();

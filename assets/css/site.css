@@ -533,3 +533,22 @@ h1.post-title {
   .page { padding: 7rem 0 4rem; }
   .page-wrap { padding: 0 1rem; }
 }
+
+/* ── MOBILE NAV ── */
+.nav-toggle {
+  display: none; background: none; border: 1px solid var(--rule-soft);
+  color: var(--text); width: 36px; height: 36px; border-radius: 8px;
+  align-items: center; justify-content: center; cursor: pointer;
+}
+.nav-toggle svg { width: 18px; height: 18px; }
+@media (max-width: 960px) {
+  .nav-right { gap: 0.8rem; }
+  .nav-toggle { display: inline-flex; }
+  .nav-links.open {
+    display: flex; flex-direction: column; gap: 0;
+    position: absolute; top: 62px; left: 0; right: 0;
+    background: var(--bg); border-bottom: 1px solid var(--rule-soft);
+    padding: 0.5rem 1rem 1rem;
+  }
+  .nav-links.open a { display: block; padding: 0.8rem 0; border-bottom: 1px solid var(--rule-soft); }
+}
